@@ -1,5 +1,7 @@
 # UniVault Fusion 🎓
 
+> UniVault Fusion is the Supabase version of the student records and portfolio app. A running frontend needs the Supabase project URL, public key, and database setup described below.
+
 **The Ultimate Professional Student Vault Application**
 
 A modern, scalable, and beautifully designed application for managing student academic achievements, records, and portfolios. Built with the best features from both Binary Brothers and HackBlits versions.
