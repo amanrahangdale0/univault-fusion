@@ -4,7 +4,7 @@
 
 [Project overview](https://amanrahangdale.vercel.app/univault-fusion/) · [Portfolio entry](https://amanrahangdale.vercel.app/univault-fusion/)
 
-> UniVault Fusion is the Supabase version of the student records and portfolio app. A running frontend needs the Supabase project URL, public key, and database setup described below.
+> UniVault Fusion is the Supabase version of the student records and portfolio app. The [public deployment](https://univault-fusion.vercel.app/) shows a read-only project overview until the Supabase URL and public key are configured. Authentication and dashboards require the backend setup described below.
 
 **The Ultimate Professional Student Vault Application**
 
