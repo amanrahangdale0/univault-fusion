@@ -1,5 +1,9 @@
 # UniVault Fusion 🎓
 
+<img src="public/brand.png" width="52" height="52" alt="">
+
+[Project overview](https://amanrahangdale.vercel.app/univault-fusion/) · [Portfolio entry](https://amanrahangdale.vercel.app/univault-fusion/)
+
 > UniVault Fusion is the Supabase version of the student records and portfolio app. A running frontend needs the Supabase project URL, public key, and database setup described below.
 
 **The Ultimate Professional Student Vault Application**
@@ -496,3 +500,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 **Built with ❤️ for educators and students worldwide**
+
+
+## Rights
+
+This repository is available for portfolio review. See [NOTICE](NOTICE) for attribution and rights.

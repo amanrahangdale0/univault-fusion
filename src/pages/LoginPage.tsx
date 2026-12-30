@@ -6,7 +6,7 @@ import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Alert, AlertDescription } from '@/components/ui/alert';
-import { Lock, AlertCircle } from 'lucide-react';
+import { AlertCircle } from 'lucide-react';
 
 const LoginPage: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -58,9 +58,7 @@ const LoginPage: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-8">
           <div className="flex items-center justify-center mb-4">
-            <div className="bg-primary rounded-lg p-3">
-              <Lock className="w-6 h-6 text-primary-foreground" />
-            </div>
+            <img src="/brand.png" width={52} height={52} alt="" className="rounded-lg" />
           </div>
           <h1 className="text-3xl font-bold text-foreground">UniVault Fusion</h1>
           <p className="text-muted-foreground mt-2">Professional Student Vault</p>
